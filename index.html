@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackboard Learn</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+    <!-- ============================================== -->
+    <!-- 1. LOGIN PAGE -->
+    <!-- ============================================== -->
+    <div id="login-page" class="page active">
+        <div class="login-container">
+            <div class="login-left">
+                <div class="support-links">
+                    <div class="support-card">
+                        <div class="support-text">
+                            <h3>لوائح التعلم الرقمي</h3>
+                            <p>E-Learning Regulations</p>
+                        </div>
+                    </div>
+                    <div class="support-card">
+                        <div class="support-text">
+                            <h3>الأدلة التعليمية</h3>
+                            <p>E-Learning Support Materials</p>
+                        </div>
+                    </div>
+                    <div class="support-card">
+                        <div class="support-text">
+                            <h3>الدعم الفني</h3>
+                            <p>E-Learning Technical Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="login-right">
+                <div class="login-form">
+                    <div class="logo-area">
+                        <h2>Blackboard</h2>
+                        <span class="learn-ultra">LEARN ULTRA</span>
+                    </div>
+                    <div class="form-group">
+                        <label>اسم المستخدم</label>
+                        <input type="text" value="445007227" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label>كلمة المرور</label>
+                        <input type="password" value="Raghad1212" readonly>
+                    </div>
+                    <button class="btn btn-primary" onclick="navigateTo('main-layout', 'activity-page')">تسجيل دخول الطلاب</button>
+                    <button class="btn btn-primary" style="margin-top: 10px;" onclick="navigateTo('main-layout', 'activity-page')">تسجيل دخول أعضاء هيئة التدريس</button>
+                </div>
+            </div>
+        </div>
+        <div class="login-footer">
+            © Blackboard Inc 1997-2026. جميع الحقوق محفوظة.
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- MAIN LAYOUT (Sidebar + Content) -->
+    <!-- ============================================== -->
+    <div id="main-layout" class="page" style="display: none;">
+        
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>Blackboard</h2>
+                <div class="user-profile">
+                    <div class="avatar"></div>
+                    <span>رغد بنت محمد بن حاز...</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li onclick="navigateTo('main-layout', 'activity-page')" id="nav-activity">النشاط</li>
+                <li onclick="navigateTo('main-layout', 'courses-page')" id="nav-courses">المقررات الدراسية</li>
+                <li>منتديات المجموعة</li>
+                <li>التقويم</li>
+                <li>الرسائل</li>
+                <li>التقديرات</li>
+                <li>الأدوات</li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>تسجيل الخروج</p>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <div class="content-area">
+            
+            <!-- 2. ACTIVITY PAGE -->
+            <div id="activity-page" class="sub-page">
+                <div class="page-header">
+                    <h1>بيان النشاط</h1>
+                </div>
+                <div class="activity-stream">
+                    <div class="stream-section">
+                        <h3>هام</h3>
+                        <div class="stream-card danger">
+                            <div class="stream-content">
+                                <span class="support-badge" style="display:inline-block; margin-bottom:5px;">إعلان هام</span>
+                                <h4>الرسوميات الحاسوبية</h4>
+                                <p>تم نشر مستند الرسوميات الحاسوبية</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stream-section">
+                        <h3>قادم</h3>
+                        <div class="stream-card">
+                            <div class="stream-content">
+                                <span class="support-badge" style="display:inline-block; margin-bottom:5px;">تكليف</span>
+                                <h4>الرسوميات الحاسوبية</h4>
+                                <p>تم إضافة نشاط مرتبط بحساب نقطة Viewport</p>
+                                <span class="date-text">تاريخ الاستحقاق: 2026/05/15</span>
+                            </div>
+                        </div>
+                        <div class="stream-card">
+                            <div class="stream-content">
+                                <span class="support-badge" style="display:inline-block; margin-bottom:5px;">تمرين</span>
+                                <h4>الرسوميات الحاسوبية</h4>
+                                <p>تم نشر محتوى التحويل من Window إلى Viewport</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stream-section">
+                        <h3>حديث</h3>
+                        <div class="stream-card">
+                            <div class="stream-content">
+                                <span class="support-badge" style="display:inline-block; margin-bottom:5px;">تنبيه</span>
+                                <h4>الرسوميات الحاسوبية</h4>
+                                <p>تذكير بموعد مراجعة محتوى الرسوميات الحاسوبية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. COURSES PAGE -->
+            <div id="courses-page" class="sub-page" style="display: none;">
+                <div class="page-header">
+                    <h1>المقررات الدراسية</h1>
+                </div>
+                <div class="courses-list">
+                    <div class="course-card" onclick="navigateTo('main-layout', 'course-content-page')">
+                        <div class="course-color" style="background-color: #3f51b5;"></div>
+                        <div class="course-info">
+                            <h3>الرسوميات الحاسوبية</h3>
+                            <p>IS1754_23827144720</p>
+                            <span class="status">مفتوح | مزيد من المعلومات</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-color" style="background-color: #8bc34a;"></div>
+                        <div class="course-info">
+                            <h3>أمن نظم المعلومات_23831</h3>
+                            <p>IS1512_23831144720</p>
+                            <span class="status">مفتوح | مزيد من المعلومات</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-color" style="background-color: #9c27b0;"></div>
+                        <div class="course-info">
+                            <h3>الأعمال الإلكترونية_23725</h3>
+                            <p>IS1771_23725144720</p>
+                            <span class="status">مفتوح | مزيد من المعلومات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <!-- 4. COURSE CONTENT PAGE -->
+            <div id="course-content-page" class="sub-page" style="display: none;">
+                <div class="course-banner">
+                    <h1>الرسوميات الحاسوبية</h1>
+                    <div class="course-tabs">
+                        <span class="active">المحتوى</span>
+                        <span>التقويم</span>
+                        <span>المناقشات</span>
+                        <span>دفتر التقديرات</span>
+                    </div>
+                </div>
+
+                <div class="course-layout">
+                    <div class="course-sidebar">
+                        <div class="sidebar-block">
+                            <h4>عضو هيئة تدريس بالمقرر الدراسي</h4>
+                            <p style="font-size: 14px; font-weight: 600; color: #262626; margin: 0;">د. أحمد حابش</p>
+                        </div>
+                        <div class="sidebar-block">
+                            <h4>التفاصيل والإجراءات</h4>
+                            <ul>
+                                <li>الكشف</li>
+                                <li>Class Collaborate</li>
+                                <li>الحضور</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="course-items">
+                        <h3 class="section-title">محتوى المقرر الدراسي</h3>
+
+                        <!-- ITEM 1: Full chapter with Reading Support -->
+                        <div class="content-item" id="reading-item">
+                            <div class="item-header" onclick="toggleItem('reading-content')">
+                                <div>
+                                    <div class="item-title">مستند 1: الرسوميات الحاسوبية</div>
+                                    <div class="item-subtitle">التحويل من Window إلى Viewport.pdf</div>
+                                </div>
+                            </div>
+
+                            <div id="reading-content" class="item-body" style="display: block;">
+                                <div id="original-view" class="document-view">
+                                    <iframe class="pdf-frame" src="assets/window-to-viewport.pdf"></iframe>
+                                    <div class="download-row">
+                                        <a href="assets/window-to-viewport.pdf" download class="btn btn-secondary">تنزيل الملف</a>
+                                    </div>
+                                </div>
+
+                                <div class="support-toolbar" style="margin-top: 15px;">
+                                    <span class="support-badge">تم تفعيل وضع القراءة</span>
+                                </div>
+
+                                <div class="support-panel">
+                                    <div class="panel-tools">
+                                        <button class="btn btn-tool" onclick="startAudio()">استماع للمحتوى</button>
+                                        <button class="btn btn-tool" onclick="showSummary()">تلخيص الشابتر</button>
+                                        <button class="btn btn-tool" onclick="showChunking()">تقسيم المحتوى</button>
+                                        <button class="btn btn-tool" onclick="showHighlighting()">تمييز السطر أثناء القراءة</button>
+                                        <button class="btn btn-tool" onclick="showComfortable()">وضع القراءة المريح</button>
+                                        <button class="btn btn-tool" onclick="showChapterQuiz()">Quiz</button>
+                                    </div>
+
+                                    <div id="audio-player" class="audio-player" style="display: none;">
+                                        <div class="audio-status">الحالة: جاري تشغيل قراءة الشابتر</div>
+                                        <div class="audio-controls">
+                                            <button class="btn btn-danger btn-sm" onclick="stopAudio()">إيقاف القراءة</button>
+                                            <div class="progress-bar-container">
+                                                <div id="audio-progress" class="progress-bar-fill" style="width: 0%"></div>
+                                            </div>
+                                        </div>
+                                        <div id="spoken-section" class="spoken-section"></div>
+                                    </div>
+                                </div>
+
+                                <div id="adaptive-learning-banner" class="adaptive-learning-banner" style="display: none;"></div>
+                                <div id="dynamic-reading-view" class="document-view" style="display: none;"></div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 2: Full chapter with Math/Numbers Support -->
+                        <div class="content-item" id="math-item">
+                            <div class="item-header" onclick="toggleItem('math-content')">
+                                <div>
+                                    <div class="item-title">مستند 2: الرسوميات الحاسوبية</div>
+                                    <div class="item-subtitle">التحويل من Window إلى Viewport.pdf</div>
+                                </div>
+                            </div>
+
+                            <div id="math-content" class="item-body" style="display: block;">
+                                <div class="document-view">
+                                    <iframe class="pdf-frame" src="assets/window-to-viewport.pdf"></iframe>
+                                    <div class="download-row">
+                                        <a href="assets/window-to-viewport.pdf" download class="btn btn-secondary">تنزيل الملف</a>
+                                    </div>
+                                </div>
+
+                                <div class="support-toolbar" style="margin-top: 15px;">
+                                    <span class="support-badge">تم تفعيل دعم الأرقام / الرياضيات</span>
+                                </div>
+
+                                <div class="support-panel math-panel">
+                                    <div class="panel-header">
+                                        <h4>الدعم الحسابي داخل الشابتر</h4>
+                                    </div>
+                                    <button class="btn btn-tool" onclick="startStepByStep()">بدء الشرح خطوة بخطوة</button>
+
+                                    <div id="step-by-step-panel" style="display: none; margin-top: 15px;">
+                                        <div class="focus-header">
+                                            <div class="focus-progress-text">الخطوة <span id="math-current-step">1</span> / 8</div>
+                                            <button class="btn btn-text" onclick="exitMathMode()">إغلاق الشرح</button>
+                                        </div>
+                                        <div id="math-step-content" class="step-card highlight-step math-step-single"></div>
+                                        <div class="math-controls">
+                                            <button class="btn btn-secondary" onclick="prevMathStep()">السابق</button>
+                                            <button class="btn btn-primary" onclick="nextMathStep()">التالي</button>
+                                            <button class="btn btn-tool" onclick="showMathHint()">تلميح</button>
+                                            <button class="btn btn-tool" onclick="showMathSimilar()">مثال مشابه</button>
+                                            <button class="btn btn-tool" onclick="checkMathStep()">تحقق من الخطوة</button>
+                                        </div>
+                                        <div id="math-feedback" class="feedback-msg" style="display: none;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 3: Full chapter with Focus Support -->
+                        <div class="content-item" id="focus-item">
+                            <div class="item-header" onclick="toggleItem('focus-content-wrapper')">
+                                <div>
+                                    <div class="item-title">مستند 3: الرسوميات الحاسوبية</div>
+                                    <div class="item-subtitle">التحويل من Window إلى Viewport.pdf</div>
+                                </div>
+                            </div>
+
+                            <div id="focus-content-wrapper" class="item-body" style="display: block;">
+                                <div id="focus-original-view" class="document-view">
+                                    <iframe class="pdf-frame" src="assets/window-to-viewport.pdf"></iframe>
+                                    <div class="download-row">
+                                        <a href="assets/window-to-viewport.pdf" download class="btn btn-secondary">تنزيل الملف</a>
+                                    </div>
+                                </div>
+
+                                <div class="support-toolbar" style="margin-top: 15px;">
+                                    <span class="support-badge">تم تفعيل وضع التركيز</span>
+                                    <button class="btn btn-sm" onclick="activateFocusMode()">تفعيل وضع التركيز</button>
+                                </div>
+
+                                <div id="focus-mode-view" class="document-view focus-box" style="display: none;">
+                                    <div class="focus-header">
+                                        <div class="focus-progress-text">التقدم: <span id="focus-current">1</span> / 6 مكتمل</div>
+                                        <button class="btn btn-text" onclick="exitFocusMode()">إنهاء وضع التركيز</button>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div id="focus-progress-bar" class="progress-bar-fill" style="width: 16.66%"></div>
+                                    </div>
+                                    <div id="focus-content" class="focus-content-box"></div>
+                                    <div class="focus-controls">
+                                        <button class="btn btn-secondary" onclick="prevFocus()">السابق</button>
+                                        <button class="btn btn-primary" onclick="nextFocus()">التالي</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Upload & Adapt -->
+                        <div class="content-item upload-section">
+                            <div class="item-header">
+                                <div class="item-title">إضافة ملف</div>
+                            </div>
+                            <div class="item-body">
+                                <p>عند رفع ملف، يتم تطبيق أدوات الدعم المناسبة تلقائيًا بناءً على ملف الدعم التعليمي للطالب.</p>
+                                <div class="upload-area">
+                                    <input type="file" id="file-upload" class="file-input" onchange="handleFileUpload(event)">
+                                    <label for="file-upload" class="btn btn-secondary">استعراض الملفات</label>
+                                    <span id="upload-filename" class="file-name"></span>
+                                </div>
+
+                                <div id="upload-result" class="status-alert success-alert" style="display: none; margin-top: 15px;">
+                                    تم رفع الملف بنجاح.<br>بناءً على ملف الدعم التعليمي الخاص بك، تم تفعيل أدوات الدعم المناسبة لهذا الملف.
+                                </div>
+
+                                <div id="upload-tools" class="support-panel" style="display: none; margin-top: 15px;">
+                                    <div class="panel-tools">
+                                        <button class="btn btn-tool" onclick="startUploadAudio()">استماع للملف</button>
+                                        <button class="btn btn-tool" onclick="showUploadSummary()">تلخيص الملف</button>
+                                        <button class="btn btn-tool" onclick="showUploadChunking()">تقسيم محتوى الملف</button>
+                                        <button class="btn btn-tool" onclick="showUploadHighlighting()">تمييز السطر أثناء القراءة</button>
+                                        <button class="btn btn-tool" onclick="showUploadComfortable()">وضع القراءة المريح</button>
+                                    </div>
+                                    <div id="upload-audio-player" class="audio-player" style="display: none;">
+                                        <div class="audio-status">الحالة: جاري قراءة الملف المرفوع</div>
+                                        <div class="audio-controls">
+                                            <button class="btn btn-danger btn-sm" onclick="stopUploadAudio()">إيقاف القراءة</button>
+                                            <div class="progress-bar-container">
+                                                <div id="upload-audio-progress" class="progress-bar-fill" style="width: 0%"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="upload-dynamic-view" class="document-view" style="display: none; margin-top: 15px;"></div>
+                                <div id="upload-original-view" class="document-view" style="display: none; margin-top: 15px;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
