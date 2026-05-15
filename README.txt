@@ -1,9 +1,38 @@
-# dyslexia-adaptai-blackboard
+# Dyslexia AdaptAI Blackboard Prototype
 
-افتح index.html في المتصفح لتشغيل النموذج.
+## Languages Used
 
-تم ترتيب صفحة المقرر لتعرض:
-1. مستند 1: الرسوميات الحاسوبية — وضع القراءة
-2. مستند 2: الرسوميات الحاسوبية — دعم الأرقام / الرياضيات
-3. مستند 3: الرسوميات الحاسوبية — وضع التركيز
-4. إضافة محتوى محلي وتطبيق أدوات الدعم
+This project is built using:
+
+- HTML
+- CSS
+- JavaScript
+
+No backend is required.  
+No database is required.  
+No installation is required.
+
+---
+
+## How to Open the Project
+
+1. Download the project files.
+
+2. Make sure these files are in the project folder:
+
+- index.html
+- style.css
+- script.js
+- assets/window-to-viewport.pdf
+
+3. Open the file:
+
+index.html
+
+in a web browser.
+
+Recommended browsers:
+
+- Google Chrome
+- Microsoft Edge
+- Firefox
