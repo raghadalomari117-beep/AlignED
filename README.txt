@@ -1,4 +1,4 @@
-# Dyslexia AdaptAI Blackboard Prototype
+# Dyslexia AdaptAI – Blackboard Prototype
 
 ## Languages Used
 
@@ -36,3 +36,15 @@ Recommended browsers:
 - Google Chrome
 - Microsoft Edge
 - Firefox
+
+---
+
+## Important Note
+
+The PDF file must stay inside the assets folder.
+
+Correct path:
+
+assets/window-to-viewport.pdf
+
+If the PDF does not appear, make sure the file name and folder path are correct.
